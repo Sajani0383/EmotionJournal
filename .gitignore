@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.exe
+journal_data.csv
+journal_entries.csv
+.DS_Store
